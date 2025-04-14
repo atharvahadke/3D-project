@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Timepass</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Add Google Fonts or other fonts here -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-text">Loading Experience...</div>
+        <div class="loader-bar-container">
+            <div id="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Three.js Canvas -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- UI Elements -->
+    <nav id="main-nav">
+        <!--<ul>
+            <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+            <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+            <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+            <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>-->
+    </nav>
+
+    <!-- Content Sections (for ScrollTrigger) - mostly empty structure -->
+    <div id="scroll-container">
+              <section id="home" class="scroll-section" data-section-index="0">
+            <!-- Content can be added here if needed for accessibility or fallback -->
+        </section>
+        <section id="about" class="scroll-section" data-section-index="1"></section>
+        <section id="projects" class="scroll-section" data-section-index="2"></section>
+        <section id="skills" class="scroll-section" data-section-index="3"></section>
+        <section id="contact" class="scroll-section" data-section-index="4">
+             <div class="contact-form-container">
+                <h2>Contact Me</h2>
+                <form id="contact-form">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+                 <p id="form-status"></p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Libraries -->
+    <script src="js/vendor/gsap.min.js"></script>
+    <script src="js/vendor/ScrollTrigger.min.js"></script>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "./three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.163.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <!-- Main Script (Module) -->
+<script src="./gsap.min.js"></script>
+<script src="./ScrollTrigger.min.js"></script>
+
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
