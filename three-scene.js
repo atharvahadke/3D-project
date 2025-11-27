@@ -133,7 +133,7 @@ function createSectionObjects() {
     // Placeholder 3D Logo (Replace with GLTF model or TextGeometry)
      const loader = new FontLoader(loadingManager);
      loader.load('https://threejs.org/examples/fonts/helvetiker_bold.typeface.json', function (font) {
-        const textGeo = new TextGeometry('sushant chutiya hai\nsabka mu mai leta hai\nsunni sala', {
+        const textGeo = new TextGeometry('ATHARVA THE ENCODER', {
             font: font,
             size: 0.6,
             height: 0.1,
